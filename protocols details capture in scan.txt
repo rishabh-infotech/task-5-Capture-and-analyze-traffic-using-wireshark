@@ -1,0 +1,19 @@
+Protocol Details Capture In Scan 
+
+TCP : As we know Transmission control protocol used to establish connection between sender and receiver and assure lossless segment transmission.
+
+2. DNS : Domain Name Server is just like a phone book , used to provide ip address of website to the browser.
+
+3. TLS v1.2 : Transport layer security version 1.2 is a cryptographic protocol designed to communicate secure communication between computers.
+
+4. SSDP : Simple service discovery protocol is a network protocol used allows devices to discover services in local network.
+
+5. ARP : Address resolve protocol is used to resolve ip address to MAC address on a local network.
+
+6. QUIC : Quick UDP Internet connection (QUICK) is a modern transport layer network protocol designed to be faster and secure transmission replacement 	for TCP. It is based on UDP and used TLS v1.2 to encrypt segment for secure transmission. It faster than TCP And secure.
+
+7. MDNS : Multicast DNS is a networking protocol that enables devices to discover each other in local network without needed ns server.
+
+8. NBNS : NetBIOS Name Service is a protocol used to resolve NetBIOS to IP address.
+
+9. HTTP : It is foundation of data communication. It allows web server to request and receive information form web server.
